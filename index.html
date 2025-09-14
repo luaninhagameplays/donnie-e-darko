@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donnie Darko</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Donnie Darko</h1>
+        <button onclick="aumentarFonte()">A+</button>
+        <button onclick="diminuirFonte()">A-</button>
+        <button onclick="alternarContraste()">Contraste</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre o Filme</h2>
+            <p>
+                Donnie Darko é um filme de suspense psicológico lançado em 2001, dirigido por Richard Kelly. 
+                A trama mistura elementos de viagem no tempo, crítica social e dilemas existenciais, 
+                e é cultuada por fãs no mundo todo.
+            </p>
+        </section>
+
+        <section>
+            <h2>Galeria</h2>
+            <div class="galeria">
+                <img src="imagens/poster.jpg" alt="Pôster Donnie Darko">
+                <img src="imagens/cena.jpg" alt="Cena do filme Donnie Darko">
+                <img src="imagens/frank.jpg" alt="Donnie e Frank">
+            </div>
+        </section>
+
+        <section>
+            <h2>Contato</h2>
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+                
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email">
+                
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem"></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Luana</p>
+    </footer>
+</body>
+</html>
